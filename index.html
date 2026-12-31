@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KHUSHIRA | Luxury Lifestyle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>KHUSHIRA<span>®</span></h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#fashion">Fashion</a>
+    <a href="#beauty">Beauty</a>
+    <a href="#accessories">Accessories</a>
+    <a href="#home-decor">Home Decor</a>
+  </nav>
+  <button onclick="showWishlist()">♡ Wishlist (<span id="count">0</span>)</button>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <p class="small">THE ART OF LIVING BEAUTIFULLY</p>
+    <h1>Find Beauty in<br><i>Everyday Living.</i></h1>
+    <p>Discover timeless fashion, beauty and lifestyle essentials.</p>
+    <a href="#fashion" class="btn">Explore Collection ↗</a>
+    <p class="free">Luxury discovery. Always free.</p>
+  </div>
+</section>
+
+<section class="categories">
+  <h2>Explore Categories</h2>
+  <div class="category-grid">
+    <a href="#fashion">Fashion</a>
+    <a href="#beauty">Beauty</a>
+    <a href="#accessories">Accessories</a>
+    <a href="#lifestyle">Lifestyle</a>
+    <a href="#home-decor">Home Decor</a>
+  </div>
+</section>
+
+<section class="products" id="fashion">
+  <p class="small">THE KHUSHIRA EDIT</p>
+  <h2>Discover <i>Our Collection</i></h2>
+
+  <input type="search" id="search"
+  placeholder="Search products...">
+
+  <select id="category" onchange="renderProducts()">
+    <option value="All">All Categories</option>
+    <option value="Fashion">Fashion</option>
+    <option value="Beauty">Beauty</option>
+    <option value="Accessories">Accessories</option>
+    <option value="Lifestyle">Lifestyle</option>
+    <option value="Home Decor">Home Decor</option>
+  </select>
+
+  <div class="product-grid" id="product-list"></div>
+</section>
+
+<section class="promise">
+  <h2>Luxury is in the Details.</h2>
+  <p>No subscriptions. No membership fees. Just beautiful discoveries.</p>
+  <p>Shop directly from original retailers.</p>
+</section>
+
+<footer>
+  <h2>KHUSHIRA®</h2>
+  <p>The Art of Living Beautifully.</p>
+  <p>© 2026 KHUSHIRA. All Rights Reserved.</p>
+  <p>Free to Explore. Always.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
